@@ -1,8 +1,8 @@
 {
   "name": "Havi összesítő",
   "short_name": "Összesítő",
-  "start_url": "./index.html",
-  "scope": "./",
+  "start_url": "/havi-osszesito/index.html",
+  "scope": "/havi-osszesito/",
   "display": "standalone",
   "background_color": "#0b1220",
   "theme_color": "#111827",
