@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#111827" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <title>Havi összesítő</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="title">Havi összesítő</div>
+    <div class="actions">
+      <button id="btnExport" class="btn">CSV export</button>
+      <button id="btnSave" class="btn btn-secondary" title="Mentés (automatikus is)">Mentés</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <div class="row">
+        <label class="label" for="valueInput">Szám bevitele</label>
+        <input id="valueInput" class="input" inputmode="decimal" placeholder="pl. 12,5" />
+        <button id="btnAdd" class="btn btn-primary">Hozzáad</button>
+      </div>
+      <div class="hint">Tipp: Enterrel is hozzáadhatod.</div>
+    </section>
+
+    <section class="card">
+      <div class="row row-wrap">
+        <div class="col">
+          <label class="label" for="monthSelect">Hónap</label>
+          <select id="monthSelect" class="select"></select>
+        </div>
+        <div class="col sum">
+          <div class="label">Összeg</div>
+          <div id="sumValue" class="sumValue">0</div>
+        </div>
+        <div class="col right">
+          <div class="label">Tételek</div>
+          <div id="countValue" class="muted">0</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="tableHeader">
+        <div>Időpont</div>
+        <div class="right">Érték</div>
+      </div>
+      <div id="list" class="list"></div>
+
+      <div class="footerRow">
+        <button id="btnClearMonth" class="btn btn-danger">Hónap törlése</button>
+        <button id="btnClearAll" class="btn btn-danger btn-outline">Minden törlése</button>
+      </div>
+      <div class="hint danger">A törlés végleges (helyi tárolóból).</div>
+    </section>
+
+    <section class="card small">
+      <div class="muted">
+        Offline működik. Adatok: a böngésző helyi tárolójában.
+      </div>
+    </section>
+  </main>
+
+  <script src="./app.js" type="module"></script>
+</body>
+</html>
